@@ -74,8 +74,25 @@
             border-color: #d946ef;
             background-color: rgba(217, 70, 239, 0.1);
             box-shadow: 0 0 15px rgba(217, 70, 239, 0.3);
-        }
-        
+        /* Fondo degradado fluido para el Hero */
+.hero-fluid-bg {
+    background: linear-gradient(-45deg, #050508, #4a044e, #083344, #3b0764);
+    background-size: 400% 400%;
+    animation: fluidGradient 14s ease infinite;
+}
+
+@keyframes fluidGradient {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}    
+        }   
         #particles-js { position: absolute; width: 100%; height: 100%; top: 0; left: 0; z-index: 1; }
         .relative-z { position: relative; z-index: 10; }
         
@@ -128,7 +145,7 @@
     </nav>
 
     <!-- Hero Section -->
-    <section id="inicio" class="relative h-screen flex items-center justify-center overflow-hidden bg-brand-dark">
+    <section id="inicio" class="relative h-screen flex items-center justify-center overflow-hidden hero-fluid-bg">
         <!-- Luces de Discoteca Animadas -->
         <div class="disco-light light-pink animate-light-sweep"></div>
         <div class="disco-light light-cyan animate-light-sweep-reverse"></div>
@@ -564,6 +581,77 @@
         </div>
     </section>
 
+   <!-- Sección de Testimonios -->
+    <section id="testimonios" class="py-24 bg-[#0a0a0f] relative border-t border-brand-900/40">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-brand-accent font-semibold tracking-widest uppercase text-sm mb-2">Lo que dicen de nosotros</h2>
+                <h3 class="font-display text-4xl sm:text-5xl font-bold text-white text-glow">Experiencias Inolvidables</h3>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Testimonio 1 -->
+                <div class="bg-brand-dark rounded-3xl p-8 border border-brand-900/50 hover:border-brand-500 transition-all duration-300 hover:-translate-y-2 shadow-xl group">
+                    <div class="flex items-center gap-4 mb-6">
+                        <div class="w-16 h-16 rounded-full overflow-hidden border-2 border-brand-500 shadow-[0_0_15px_rgba(217,70,239,0.5)]">
+                            <!-- Cambia "src" por la ruta de tu foto (ej. testimonio1.jpeg) -->
+                            <img src="https://images.unsplash.com/photo-1546015720-b8b30df5ca3c?w=200&h=200&fit=crop&q=80" alt="Cliente Quinceaños" class="w-full h-full object-cover">
+                        </div>
+                        <div>
+                            <h4 class="text-white font-bold text-lg">Luciana & Familia</h4>
+                            <p class="text-brand-500 font-medium">Quinceaños</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-300 leading-relaxed italic">
+                        "¡La fiesta fue espectacular! Todos los invitados no pararon de bailar y la música estuvo genial. DJ Crazy Beats hizo que el quinceañero de mi hija fuera inolvidable."
+                    </p>
+                    <div class="mt-4 text-brand-accent">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                </div>
+
+                <!-- Testimonio 2 -->
+                <div class="bg-brand-dark rounded-3xl p-8 border border-brand-900/50 hover:border-brand-accent transition-all duration-300 hover:-translate-y-2 shadow-xl group">
+                    <div class="flex items-center gap-4 mb-6">
+                        <div class="w-16 h-16 rounded-full overflow-hidden border-2 border-brand-accent shadow-[0_0_15px_rgba(6,182,212,0.5)]">
+                            <!-- Cambia "src" por la ruta de tu foto (ej. testimonio2.jpeg) -->
+                            <img src="https://images.unsplash.com/photo-1583921312389-9a286a111ba1?w=200&h=200&fit=crop&q=80" alt="Cliente Bodas" class="w-full h-full object-cover">
+                        </div>
+                        <div>
+                            <h4 class="text-white font-bold text-lg">Camila & Marco</h4>
+                            <p class="text-brand-accent font-medium">Bodas</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-300 leading-relaxed italic">
+                        "Profesionalismo de principio a fin. Supieron adaptar la música para todos nuestros invitados, desde la cena hasta la hora loca. ¡El sonido y las luces estuvieron de otro nivel!"
+                    </p>
+                    <div class="mt-4 text-brand-accent">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                </div>
+
+                <!-- Testimonio 3 -->
+                <div class="bg-brand-dark rounded-3xl p-8 border border-brand-900/50 hover:border-brand-purple transition-all duration-300 hover:-translate-y-2 shadow-xl group">
+                    <div class="flex items-center gap-4 mb-6">
+                        <div class="w-16 h-16 rounded-full overflow-hidden border-2 border-brand-purple shadow-[0_0_15px_rgba(139,92,246,0.5)]">
+                            <!-- Cambia "src" por la ruta de tu foto (ej. testimonio3.jpeg) -->
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200&h=200&fit=crop&q=80" alt="Cliente Evento Corporativo" class="w-full h-full object-cover">
+                        </div>
+                        <div>
+                            <h4 class="text-white font-bold text-lg">Carlos Mendoza</h4>
+                            <p class="text-brand-purple font-medium">Evento Corporativo</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-300 leading-relaxed italic">
+                        "La mejor energía. Contratamos a DJ Crazy Beats para nuestro evento de fin de año y superó todas las expectativas. Excelente repertorio y muy buena animación."
+                    </p>
+                    <div class="mt-4 text-brand-accent">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
     <!-- Footer -->
     <footer class="bg-black py-12 border-t border-brand-900/40">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
